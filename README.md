@@ -1,4 +1,6 @@
 # Parametric Modelling Suite
+
+[← Back to Aisjam's Blender Tools](https://github.com/Aisjam/Blender)
 Version 0.1.1 — Aisjam
 
 ![Ten modifiers in the example scene](docs/preview.png)
@@ -82,3 +84,18 @@ Open `examples/Parametric Examples.blend` directly. There are ten sample objects
 `build_assets.py` authors the native graphs, including the prebuilt Loft graph in `loft_source.blend`. Run with Blender in background mode to regenerate assets; `validate_and_examples.py` loads them independently, runs regression checks, and builds the example file. No Python needs to run on a user's machine to evaluate a saved modifier.
 
 Tests in Blender 4.3.2 (including test_asset_export.py for modifier asset persistence): all ten asset files append independently, generate finite non-empty mesh geometry on prepared inputs; Loft caps, closed Panel thickness, spacing/count changes, grid density changes, Cable hollow/solid, external module collections, Rail surface mode, native library registration and fallback add operator.
+
+---
+
+## Support & Connect
+
+If you find this tool useful, consider giving the repository a ⭐ on GitHub. It helps others discover the project and supports the continued development of free creative tools.
+
+- [Website](https://aisjam.com.au/)
+- [GitHub](https://github.com/Aisjam)
+- [YouTube — Aisjam](https://www.youtube.com/@Aisjam)
+- [YouTube — Aisjam 3D](https://www.youtube.com/@aisjam3D)
+- [YouTube — Aisjam Immersive](https://www.youtube.com/@AisjamImmersive)
+- [Explore more Blender tools](https://github.com/Aisjam/Blender)
+
+Created by [Aisjam](https://aisjam.com.au/)
